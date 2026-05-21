@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+nltk
+en_core_web_sm
+streamlit
+WordCloud
+spacy
+spacy-transformers
